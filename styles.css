@@ -1,0 +1,173 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+body {
+  font-family: "Roboto", sans-serif;
+  margin: 0;
+}
+
+#hero {
+    background-color: #1f2937;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 10rem;
+}
+
+#hero>div {
+    margin: 5rem 10rem;
+    padding-bottom: 7rem;
+    display: flex;
+    justify-content: space-between;
+    gap: 48px;
+}
+
+.hero-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.hero-image {
+
+    flex: 1;
+    height: 200px;
+    width: 450px;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    gap: 48px;
+}
+
+h1 {
+    color: #f9faf8;
+    font-weight: 900;
+    font-size: 48px;
+    margin: 0;
+    padding: 0;
+    line-height: 0.9;
+}
+
+.hero-text {
+    margin: 0;
+}
+
+nav>h2 {
+    color: #f9faf8;
+    font-size: 24px;
+}
+
+.hero-text, li, #cto>div>p, footer>h3 {
+    color: #e5e7eb;
+    font-size: 18px;
+}
+
+.btn {
+    text-decoration: none;
+    color: #f9faf8;
+    font-size: 18px;
+    font-weight: 500;
+    padding-top: 0;
+    padding: 6px 16px;
+    border-radius: 8px;
+}
+
+.btn-primary {
+    background-color: #3882f6;
+    width: fit-content;
+    
+}
+
+#highlights>h2 {
+    font-size: 36px;
+    font-weight: 900;
+    color: #1f2937;
+    text-align: center;
+}
+
+.container {
+    margin: 1rem 10rem;
+    margin-bottom: 6rem;
+    display: flex;
+    justify-content: space-evenly;
+    
+}
+
+div>img {
+    width: 150px;
+    height: 150px;
+    border: 3px solid #3882f6;
+    border-radius: 8px;
+}
+
+.subtitle {
+    width: 150px;
+    text-align: center;
+    color: #1f2937ce;
+    
+}
+
+#testimonial {
+    background-color: #e5e7eb;
+    padding: 5rem 14rem;
+    padding-bottom: 7rem;
+}
+
+#testimonial>p {
+    font-size: 32px;
+    font-weight: 300;
+    font-style: italic;
+    color: #1f2937;
+}
+
+#testimonial>span {
+    font-size: 24px;
+    font-weight: 500;
+    color: #1f2937;
+    float: right;
+}
+
+#cto {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #3882f6;
+    padding: 16px 24px;
+    border-radius: 8px;
+    margin: 6rem 10rem;
+}
+
+#cto>div>h2 {
+    font-size: 24px;
+    font-weight: 500;
+    color: #f9faf8;
+    margin-bottom: 0;
+}
+
+#cto>div>p {
+    margin-top: 0;
+}
+
+
+.btn-secondary {
+    border: 2px solid;
+    height: fit-content;
+}
+
+footer {
+   
+    background-color: #1f2937;
+    text-align: center;
+    margin: 0;
+    padding: 1rem 10rem;
+    
+}
+
+footer>h3 {
+    font-weight: 400;
+}

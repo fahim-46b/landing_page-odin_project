@@ -3,42 +3,65 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
     <title>Landing Page</title>
   </head>
   <body>
-    <header>
-      <nav>
-        <h2>Header Logo</h2>
-      </nav>
-      <ul>
-        <li>header link one</li>
-        <li>header link two</li>
-        <li>header link three</li>
-      </ul>
-    </header>
     <main>
       <section id="hero">
+        <nav>
+          <h2>Header Logo</h2>
+
+          <ul>
+            <li>header link one</li>
+            <li>header link two</li>
+            <li>header link three</li>
+          </ul>
+        </nav>
         <div>
-          <h1>This website is awesome</h1>
-          <p>
-            This website has some subtext that goes here under the main title.
-            It's a smaller font and the color is lower contrast.
-          </p>
-          <a href="">Sign up</a>
+          <div class="hero-content">
+            <h1>This website is awesome</h1>
+            <p class="hero-text">
+              This website has some subtext that goes here under the main title.
+              It's a smaller font and the color is lower contrast.
+            </p>
+            <a class="btn btn-primary" href="">Sign up</a>
+          </div>
+          <img
+            class="hero-image"
+            src="https://picsum.photos/400/200"
+            alt="random image"
+          />
         </div>
-        <img src="https://picsum.photos/200/400" alt="random image" />
       </section>
       <section id="highlights">
         <h2>Some random information.</h2>
-        <img src="https://picsum.photos/200" alt="random image" />
-        <title>this is some subtext under an illustration or image</title>
-        <img src="https://picsum.photos/200" alt="random image" />
-        <title>this is some subtext under an illustration or image</title>
-        <img src="https://picsum.photos/200" alt="random image" />
-        <title>this is some subtext under an illustration or image</title>
-        <img src="https://picsum.photos/200" alt="random image" />
-        <title>this is some subtext under an illustration or image</title>
-        <title></title>
+        <div class="container">
+          <div>
+            <img src="https://picsum.photos/200" alt="random image" />
+            <p class="subtitle">
+              this is some subtext under an illustration or image
+            </p>
+          </div>
+          <div>
+            <img src="https://picsum.photos/200" alt="random image" />
+            <p class="subtitle">
+              this is some subtext under an illustration or image
+            </p>
+          </div>
+          <div>
+            <img src="https://picsum.photos/200" alt="random image" />
+            <p class="subtitle">
+              this is some subtext under an illustration or image
+            </p>
+          </div>
+          <div>
+            <img src="https://picsum.photos/200" alt="random image" />
+            <p class="subtitle">
+              this is some subtext under an illustration or image
+            </p>
+          </div>
+        </div>
       </section>
       <section id="testimonial">
         <p>
@@ -54,10 +77,10 @@
           <p>
             Sign up for our product by clicking that button right over there!
           </p>
-          <a href="">Sign up</a>
         </div>
+        <a class="btn btn-secondary" href="">Sign up</a>
       </section>
-      <footer><h6>Copyright ©️ The Odin Project 2021</h6></footer>
+      <footer><h3>Copyright ©️ The Odin Project 2021</h3></footer>
     </main>
   </body>
 </html>
